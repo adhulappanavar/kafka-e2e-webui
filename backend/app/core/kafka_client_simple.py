@@ -159,7 +159,7 @@ class KafkaClient:
             temp_config = {
                 'bootstrap.servers': '127.0.0.1:9092',
                 'group.id': 'temp-message-reader',
-                'auto.offset.reset': 'latest',
+                'auto.offset.reset': 'earliest',
                 'enable.auto.commit': False
             }
             
